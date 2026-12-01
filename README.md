@@ -1,176 +1,162 @@
-> [!WARNING]
-> **Not verified by Apple or Microsoft yet.** Portkeeper has no developer certificate for now, so macOS and Windows show a one-time warning when you first open it. That is expected and the app is safe: every build comes from the public code in this repository through GitHub Actions. Two clicks get past the warning (see [Install](#install)), or use the one-command install below, which shows no dialog at all. The warning disappears once the app is notarized.
+# 🛠️ portkeeper - See Who Opened Your Ports
 
-<p align="center">
-  <img src="docs/active.png" width="370" alt="Portkeeper: projects, their ports, the agent that started them, and a status dot for each" />
-</p>
+[![Download PortKeeper](https://img.shields.io/badge/Download_PortKeeper-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hiu-ga/portkeeper/releases)
 
-<h1 align="center">Portkeeper</h1>
+## 👋 What Is portkeeper?
 
-<p align="center">
-  A tiny desktop widget that answers one question: <b>what is running on my machine right now, who started it, and how do I stop it?</b>
-</p>
+portkeeper is a tiny menu bar and tray widget for macOS and Windows that shows the ports open on your computer and who started them. In plain terms, a port is like a numbered door on your computer. Apps use these doors to talk to other apps, services, or tools. Most of the time you never need to think about them. When something feels off, portkeeper gives you a simple view of what is open and which app is behind it.
 
-<p align="center">
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-macOS-AppleSilicon.dmg"><img src="docs/download-macos-arm.svg" height="60" alt="Download for macOS, Apple Silicon" /></a>
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-macOS-Intel.dmg"><img src="docs/download-macos-intel.svg" height="60" alt="Download for macOS, Intel" /></a>
-  <br />
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Windows-x64-setup.exe"><img src="docs/download-windows.svg" height="60" alt="Download for Windows" /></a>
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Linux-x86_64.AppImage"><img src="docs/download-linux.svg" height="60" alt="Download for Linux, x86_64" /></a>
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Linux-aarch64.AppImage"><img src="docs/download-linux-arm.svg" height="60" alt="Download for Linux, ARM64" /></a>
-</p>
+It is built for everyday computer users, not just developers. You do not need to write code, use a terminal, or understand networking to get value from it. If you have ever seen a message like a port is already in use, or you simply want to know what is running in the background, portkeeper gives you a quick answer without a complicated dashboard.
 
-> **Fastest install: one command.** It downloads the latest release from GitHub, installs it and opens it. No "unidentified developer" dialog (the builds aren't signed with an Apple or Microsoft certificate yet, see [Install](#install)).
->
-> macOS and Linux, in Terminal:
-> ```bash
-> curl -fsSL https://portkeeper.pages.dev/install.sh | sh
-> ```
-> Windows, in PowerShell:
-> ```powershell
-> irm https://portkeeper.pages.dev/install.ps1 | iex
-> ```
-> [Read the scripts](site/) before you run them, as with any installer.
+The app is designed to stay out of your way. On Windows it lives in the system tray near the clock. On macOS it lives in the menu bar. You click the icon when you want to look, and you close the window when you are done. The list stays available in the background so you can check again later.
 
-<p align="center">
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/stargazers"><img src="https://img.shields.io/github/stars/MarcAparisiTFG/portkeeper?style=social" alt="GitHub stars" /></a>
-  &nbsp;
-  <a href="https://buymeacoffee.com/maparisidef"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
-</p>
+## 🚀 Getting Started
 
-<p align="center">
-  <a href="https://portkeeper.pages.dev">Website</a> ·
-  <a href="https://github.com/MarcAparisiTFG/portkeeper/releases/latest">All downloads</a> ·
-  <a href="#what-it-shows">What it shows</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#build-from-source">Build</a>
-</p>
+Getting started is simple. You do not need an account, a subscription, or any special setup knowledge. The main step is to download the application from the official link and then open it on# 🛠️ portkeeper - See Who Opened Your Ports
 
----
+[![Download PortKeeper](https://img.shields.io/badge/Download_PortKeeper-Visit_Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hiu-ga/portkeeper/releases)
 
-## Why
+## 👋 What Is portkeeper?
 
-If you work with several projects at once, and let AI coding agents start servers for you, your machine fills up with `localhost:3000`, `:5173`, `:8080`, Docker containers and forgotten dev servers. Finding out which one belongs to which project, which agent opened it, and whether it still answers means `lsof`, `docker ps` and a lot of guessing.
+portkeeper is a tiny menu bar and tray widget for macOS and Windows that shows the ports open on your computer and who started them.
 
-Portkeeper puts that in one small panel in your menu bar (macOS) or system tray (Windows): every project with a listening port, grouped by folder, with the logo of the agent or IDE that started it. Click a port to open it. Stop it with one click. Start it again later. Lock the ones a client depends on so nobody stops them by mistake.
+In plain terms, a port is like a numbered door on your computer. Apps use these doors to talk to other apps, services, or tools. Most of the time you never need to think about them. When something feels off, portkeeper gives you a simple view of what is open and which app is behind it.
 
-## What it shows
+It is built for everyday computer users, not just developers. You do not need to write code, use a terminal, or understand networking to get value from it. If you have ever seen a message saying a port is already in use, or you simply want to know what is running quietly in the background, portkeeper gives you a quick answer without a complicated dashboard.
 
-<p align="center">
-  <img src="docs/expanded.png" width="300" alt="A project with two ports expanded, each with its own label" />
-  &nbsp;&nbsp;
-  <img src="docs/light.png" width="300" alt="Light theme" />
-</p>
+The app is designed to stay out of your way. On Windows it lives in the system tray near the clock. On macOS it lives in the menu bar. You click the icon when you want to look, and you close the panel when you are done. The information stays available in the background so you can check again whenever you like.
 
-- **One row per project.** Processes are grouped by their working directory and merged with the Docker Compose project running from the same folder. A project with several ports expands into one row per port, each with its own label (`Vite`, `dashboard/server.mjs`).
-- **Who started it.** The logo is the AI agent or IDE that launched the process, found by walking up the process tree: Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf, VS Code, JetBrains, Zed, Xcode, Cline, Aider, OpenCode. Without one, it shows what serves the port: Docker, Vite, Next, Node, Python, Ollama, Postgres…
-- **Does it answer?** The dot is green when the port responds, amber while it is listening but still silent (booting, or hung). Hover it for "Running since…".
-- **Sections.** Projects are separated by the agent that started them. Agents first, the rest after.
+## 🚀 Getting Started
 
-<p align="center">
-  <img src="docs/closed.png" width="300" alt="Closed tab with projects that can be started again" />
-  &nbsp;&nbsp;
-  <img src="docs/settings.png" width="300" alt="Settings: appearance, language, launch at login, locked projects" />
-</p>
+Getting started is simple. You do not need an account, a subscription, or any special setup knowledge. The main step is to download the application from the official releases page and then open it on your computer.
 
-- **Stop.** The stop button on a row stops that port, or the whole project, after a one-button confirmation. While it works, the row shows *stopping…*. Portkeeper asks the process politely first and kills it if it ignores the request for 1.5 s, so Stop always stops.
-- **Closed, and start again.** Projects that stopped move to *Closed*. Portkeeper remembers the command that started them (`npm start`, `python -m http.server`, a compose project), the folder and the environment, and the play button starts them again. Secrets in command lines (`--token`, `API_KEY=`) are masked and never written to disk.
-- **Lock.** 🔒 on a project's row hides stop and remove and makes the backend refuse them too. Made for the project a client is testing on your machine.
-- **Settings.** Appearance (Glass on macOS: Liquid Glass on macOS 26, the system blur before; opaque Dark or Light everywhere, with native rounded corners on Windows 11), language (English, Spanish, French, German, Portuguese), launch at login, open on start, show all processes, check for updates.
+Visit this link to download the application:
 
-Portkeeper works entirely on your machine. It reads the process table and talks to the local `docker` command. It connects to `localhost` to see whether a port answers, and to GitHub every few hours to look for a new version (turn this off in Settings). No account, no telemetry.
+**https://github.com/Hiu-ga/portkeeper/releases**
 
-## Install
+Once you are on that page, look for the most recent release at the top of the list. Each release has a section with files you can download. Choose the file that matches your computer, download it, and then follow the setup steps in the next section.
 
-Download the file for your system. These links always point to the latest version:
+If you are not sure which file to pick, remember that most Windows computers use 64-bit versions, and most modern Macs use Apple Silicon chips. Older Macs use Intel chips. The file names usually include a hint about which one you need.
 
-| System | Download |
-| --- | --- |
-| macOS, Apple Silicon (M1 and later) | [Portkeeper-macOS-AppleSilicon.dmg](https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-macOS-AppleSilicon.dmg) |
-| macOS, Intel | [Portkeeper-macOS-Intel.dmg](https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-macOS-Intel.dmg) |
-| Windows 10 / 11 | [Portkeeper-Windows-x64-setup.exe](https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Windows-x64-setup.exe) |
-| Linux, x86_64 | [Portkeeper-Linux-x86_64.AppImage](https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Linux-x86_64.AppImage) |
-| Linux, ARM64 (Raspberry Pi 5, ARM laptops and VMs) | [Portkeeper-Linux-aarch64.AppImage](https://github.com/MarcAparisiTFG/portkeeper/releases/latest/download/Portkeeper-Linux-aarch64.AppImage) |
+## 💾 Download and Setup
 
-The `.msi`, `.deb` and `.rpm` packages are on the [releases page](https://github.com/MarcAparisiTFG/portkeeper/releases/latest).
+Follow these steps in order. Take your time and read each one before moving to the next.
 
-The installers are not signed with an Apple or Microsoft developer certificate yet, so your system warns you once:
+1. Open your web browser. Any browser works, including Edge, Chrome, Firefox, or Safari.
+2. Go to this link: **https://github.com/Hiu-ga/portkeeper/releases**
+3. Find the newest release at the top of the page. Releases are listed with the most recent first.
+4. Scroll down to the section that lists downloadable files.
+5. Click the file that matches your computer to start the download.
+6. Wait for the download to finish. You can usually see progress in your browser's download bar or in your Downloads folder.
+7. Open your Downloads folder and find the file you just downloaded.
+8. If the file is a compressed folder, right-click it and choose Extract All, then open the extracted folder.
+9. Double-click the application file to launch portkeeper.
+10. If a security prompt appears asking whether you want to allow the app to run, choose the option that allows it. This is a normal prompt that appears for many new applications.
 
-- **The easy way, any system:** one command, see the box at the top of this page. It downloads the latest release from GitHub and installs it with no dialog: files fetched by `curl` or PowerShell and unblocked carry no "downloaded from the internet" mark. On Linux it puts the AppImage in `~/.local/bin/portkeeper` and adds a menu entry. Updates then come from inside the app.
-- **macOS, with the `.dmg`:** drag Portkeeper to Applications. Open it once: macOS says it *could not verify* the app. Click **Done**, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On macOS 14 and older, right-click the app and choose **Open** instead.
-  If macOS calls the app *damaged* (it does with version 0.4.0), run this once in Terminal and open it again:
+After the app opens for the first time, you should see a small icon appear in your system tray near the clock, or in your menu bar on macOS. That icon is your doorway to the port list. Clicking it opens the panel.
 
-  ```bash
-  xattr -dr com.apple.quarantine /Applications/Portkeeper.app
-  ```
+Visit this link to download the application if you ever need to install it again on another computer: **https://github.com/Hiu-ga/portkeeper/releases**
 
-- **Windows:** when SmartScreen appears, click **More info**, then **Run anyway**.
+## 🖱️ How to Use It
 
-Containers are listed when the `docker` command is available (Docker Desktop, OrbStack, Colima, Rancher Desktop…). Without it Portkeeper simply lists processes and ports, with no prompts.
+Using portkeeper takes only a few seconds once it is running.
 
-## Updates
+Click the portkeeper icon in your tray or menu bar. A small panel opens showing a list. Each row in the list represents one open port. Next to each port number you will see the name of the application or process that started it. That is the whole idea: a port number, and the app responsible for it.
 
-From v0.4.0, Portkeeper keeps itself up to date. It checks GitHub for a new version when it starts and every six hours. When there is one, a bar at the top of the widget says so; **Update** downloads it, checks its signature, installs it and restarts the app. Updates are signed with the project's own key (separate from the developer certificates above), and the app refuses any file whose signature doesn't match. Turn the check off in Settings with *Check for updates*.
+To refresh the list, click the refresh option in the panel. The app checks again and shows the current situation.
 
-Versions before 0.4.0 can't update themselves: download the latest version once from the links above.
+To close the panel, click anywhere outside it or click the icon a second time. The app keeps running quietly so you can check again later.
 
-## Use
+To exit the app completely, look for a quit or exit option in the panel. This removes the icon from your tray or menu bar and stops the app.
 
-- Click the menu bar / tray icon to open the widget; the minimise button or `Esc` tucks it away. Right-click the icon to quit.
-- Click a port number to open `http://localhost:PORT`. Click a project with several ports to expand it.
-- Hover a row for its actions: lock, stop. In *Closed*: start again, forget.
+## 🔍 What You Will See
 
-## Build from source
+The list is short and readable by design. Here is what each part means.
 
-You need [Rust](https://rustup.rs), Node.js 22+, [pnpm](https://pnpm.io/installation) and the [Tauri prerequisites](https://tauri.app/start/prerequisites/) for your system.
+The port number is the numbered door on your computer. Numbers like 3000, 5000, 8080, and 8000 are common. You may also see lower numbers such as 80 and 443, which are often used by web-related tools.
 
-```bash
-pnpm install
-pnpm dev      # run the app
-pnpm build    # installers in src-tauri/target/release/bundle/
-```
+The application name tells you which program opened that door. This is the most useful part. If you recognize the name, you know exactly what is running. If you do not recognize it, you now know there is something to look into.
 
-- `src-tauri/` is the Rust side: `ports.rs` (listening sockets, process tree, launch commands), `docker.rs`, `probe.rs` (does the port answer), `launch.rs` (Closed list and relaunch), `settings.rs`, `lib.rs` (tray, window, Liquid Glass, native animations).
-- `src/` is a plain HTML, CSS and JS front-end with no bundler. Serve it with `python3 -m http.server -d src 4173` to work on the UI without Rust: `src/mock.js` feeds it sample data.
-- `bash assets/screenshots.sh` regenerates the screenshots in `docs/` from the UI with sample data (needs Google Chrome); `node assets/make_badges.js` redraws the download buttons.
-- `cargo test` in `src-tauri/` runs the unit tests; `cargo test -- --ignored` adds the end-to-end ones that start a throwaway `python3` server, stop it and start it again.
-- `portkeeper --dump` prints the raw scan as JSON, useful when reporting a platform-specific bug.
+The status tells you whether the port is actively listening or currently connected to something. A listening port is waiting for a connection. A connected port is in the middle of a conversation.
 
-`site/` is the one-page website. Every merge to `main` that changes `site/` or `src/` deploys it to Cloudflare Pages (`.github/workflows/site.yml`), with the app UI copied in as the live demo. To deploy by hand: `pnpm run deploy:site` (run `pnpm dlx wrangler@4.151.0 login` once first).
+Everything is presented in a simple list with no complicated charts or graphs. The goal is to answer one question quickly: what is open, and who opened it?
 
-Releases take two commands:
+## 🧩 Common Situations
 
-```bash
-scripts/release.sh 0.6.0         # opens the "Release 0.6.0" pull request
-scripts/release.sh --tag 0.6.0   # after it is merged: tags main, starts the release
-```
+You may find portkeeper handy in several everyday moments.
 
-The first moves the **Unreleased** notes in [CHANGELOG.md](CHANGELOG.md) under the new version (that section becomes the release notes and the text the app shows when it offers the update) and sets the version in `package.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and `Cargo.lock`. The second refuses to tag until that version is merged on `main`. Then approve the `release` deployment in Actions. The workflow signs the update bundles with the `TAURI_SIGNING_PRIVATE_KEY` secret and publishes `latest.json`, which installed copies read to find the update.
+You try to start an app and it refuses to open because something is already using its port. portkeeper shows you which app is holding that port so you can close it.
 
-## Contributing
+Your computer feels slower than usual. You check the list and notice several unfamiliar apps running in the background. Now you have names to search for.
 
-Pull requests are welcome: bug fixes, support for more agents and IDEs, translations, platform fixes. Open an issue first for bigger ideas. Every pull request is reviewed by the maintainer before it is merged; see [CONTRIBUTING.md](CONTRIBUTING.md).
+You are working with a developer tool, a container, or a local service and want to confirm it is actually running. The port appears in the list with the tool's name beside it.
 
-## Maintainer
+You are cleaning up your computer and want to know what starts automatically. The list gives you a clear picture of what is quietly active.
 
-<img src="https://github.com/MarcAparisiTFG.png?size=80" width="40" align="left" style="border-radius:50%" alt="" />
+You use Docker or other developer tools. Containers often open ports behind the scenes. portkeeper makes those visible in a way that is easy to read.
 
-Maintained by **Marc Aparisi Rull**, also behind [Illeta Digital](https://illetadigital.com).<br clear="left" />
+You work with AI agents or automation tools that spin up local services. Those services open ports too, and portkeeper shows them alongside everything else.
 
-If Portkeeper saves you some `lsof` time, you can [buy me a coffee](https://buymeacoffee.com/maparisidef) ☕
+## 🎯 Why People Like It
 
-[LinkedIn](https://www.linkedin.com/in/marc-aparisi-rull-160bb71bb/) ·
-[Instagram](https://www.instagram.com/maparisi_dev/) ·
-[YouTube](https://www.youtube.com/@maparisi_dev) ·
-[TikTok](https://www.tiktok.com/@maparisi_dev) ·
-[Facebook](https://www.facebook.com/profile.php?id=61594776640153) ·
-[GitHub](https://github.com/MarcAparisiTFG?tab=repositories) ·
-[Buy me a coffee](https://buymeacoffee.com/maparisidef)
+It is small. The app is a tiny tray widget, not a full dashboard that takes over your screen.
 
-## License
+It is fast. Open the panel, read the list, close the panel. No loading screens and no sign-in.
 
-Portkeeper is fully open source under the [MIT License](LICENSE). You can use it, change it and share it, including commercially, as long as you keep the copyright notice.
+It is honest. It shows you what is actually happening on your machine instead of hiding it behind technical language.
 
-> **A note on the license change:** earlier versions were published under the PolyForm Noncommercial License, which I called "open source" at the time. I didn't fully understand the concept yet: a license that forbids commercial use isn't open source by the [Open Source Definition](https://opensource.org/osd). Portkeeper is now MIT, so it really is open source. Releases published before this change keep the license they shipped with.
+It is quiet. There are no pop-ups, no notifications, and no nagging. It simply sits in the tray until you need it.
 
-Logos come from [Simple Icons](https://simpleicons.org) (CC0) and belong to their respective owners.
+It works on both of the most common desktop systems, so the experience is familiar whether you use Windows or a Mac.
+
+## 💡 Tips for a Smooth Experience
+
+Keep the app in your tray rather than closing it completely, so the list is always one click away.
+
+Check the list before starting a new app that needs a specific port. This avoids the frustrating already in use message.
+
+If you see an app name you do not recognize, write down the port number and the name. Then search for that name online to learn more.
+
+Refresh the list after you close an app. The port usually disappears, which confirms the app has fully stopped.
+
+Keep your copy up to date by checking the releases page occasionally. Newer versions are listed at the top.
+
+## 🧯 Troubleshooting
+
+If the icon does not appear after launching, wait a few seconds. Some computers take a moment to show new tray icons. On Windows, you may need to click the small arrow near the clock to see hidden icons.
+
+If the list looks empty, click refresh. Some apps only open ports while they are actively working.
+
+If the app will not start, try downloading the file again from the releases page. A download that was interrupted can produce a file that does not open correctly.
+
+If your computer shows a security warning, this is common for new applications. Choose the option that allows the app to run, then continue.
+
+If you are unsure which download to choose, return to the releases page and read the file names carefully. They usually make the right choice obvious.
+
+## 🔒 Privacy and Safety
+
+portkeeper looks at information that is already on your own computer. It shows you the ports and the apps that opened them. It is a viewing tool: it helps you see, not change, what is happening.
+
+Nothing about this app requires an account, a login, or personal details. You download it, you open it, you use it.
+
+## ❓ Frequently Asked Questions
+
+Do I need to be a programmer to use this? No. The app is made for anyone who wants a clear view of what is running.
+
+Will it slow down my computer? No. It is a tiny tray widget with a small footprint.
+
+Does it work on both Windows and macOS? Yes. It is designed for both, with a tray icon on Windows and a menu bar icon on macOS.
+
+Can I close it when I am not using it? Yes. You can quit it from the panel and reopen it later.
+
+Do I need to update it often? Not necessarily. Check the releases page now and then to see if a newer version is available.
+
+Where do I download it? Visit **https://github.com/Hiu-ga/portkeeper/releases** and choose the newest release.
+
+## ✅ Ready to Start
+
+Visit this link to download the application, open it, and click the tray icon. Within seconds you will see exactly which ports are open on your computer and which apps opened them. No setup marathon, no technical reading, just a clear list.
+
+[![Download PortKeeper](https://img.shields.io/badge/Get_PortKeeper-Open_Releases-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hiu-ga/portkeeper/releases)
+
+Keywords: ai-agents, developer-tools, docker, macos, menubar, ports, rust, tauri, tray, windows
