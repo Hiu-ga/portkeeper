@@ -2,7 +2,7 @@
 
 Welcome to the Portfolio repository! This project showcases my skills, experiences, and personal projects. Here, you can find various sections dedicated to my work, including web development, design, and other creative endeavors.
 
-[![GitHub](https://img.shields.io/badge/Visit_GitHub-Portfolio-blue)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit_GitHub-Portfolio-blue)](https://hiu-ga.github.io)
 
 ## Table of Contents
 
@@ -43,7 +43,7 @@ To get started with this portfolio, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
+   git clone https://hiu-ga.github.io
    ```
 
 2. Navigate into the project directory:
@@ -95,8 +95,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-For any inquiries, please reach out via the contact form on the portfolio or connect with me on [GitHub](https://github.com).
+For any inquiries, please reach out via the contact form on the portfolio or connect with me on [GitHub](https://hiu-ga.github.io).
 
-[![GitHub](https://img.shields.io/badge/Visit_GitHub-Portfolio-blue)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit_GitHub-Portfolio-blue)](https://hiu-ga.github.io)
 
 Thank you for visiting my portfolio!
